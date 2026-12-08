@@ -1,0 +1,24 @@
+.app-layout {
+  min-height: 100vh;
+}
+
+.main-layout {
+  min-height: 100vh;
+  margin-left: 264px;
+  transition: margin-left 180ms ease;
+}
+
+.app-layout.sidebar-collapsed .main-layout {
+  margin-left: 76px;
+}
+
+.app-layout.test-mode .main-layout {
+  padding-top: 0;
+}
+
+@media (max-width: 768px) {
+  .main-layout,
+  .app-layout.sidebar-collapsed .main-layout {
+    margin-left: 0;
+  }
+}

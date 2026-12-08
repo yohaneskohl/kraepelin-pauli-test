@@ -1,0 +1,457 @@
+
+.test-session {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px;
+  color: #25364b;
+}
+
+.session-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.session-eyebrow,
+.workspace-heading > div > span {
+  color: #2474d2;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.session-header h1 {
+  margin: 6px 0;
+  color: #15345b;
+  font-size: 26px;
+}
+
+.session-header p {
+  margin: 0;
+  color: #8290a3;
+  font-size: 14px;
+}
+
+.session-timer {
+  min-width: 125px;
+  padding: 12px 18px;
+  border: 1px solid #e7edf4;
+  border-radius: 10px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.session-timer span,
+.interval-counter span {
+  display: block;
+  margin-bottom: 5px;
+  color: #8290a3;
+  font-size: 12px;
+}
+
+.session-timer strong {
+  color: #15345b;
+  font-size: 25px;
+  font-variant-numeric: tabular-nums;
+}
+
+.session-progress {
+  height: 7px;
+  overflow: hidden;
+  margin-bottom: 24px;
+  border-radius: 10px;
+  background: #e9eff6;
+}
+
+.session-progress-bar {
+  height: 100%;
+  border-radius: inherit;
+  background: #2474d2;
+  transition: width 0.5s linear;
+}
+
+/* Kartu awal */
+.session-start-card,
+.session-workspace,
+.numpad-section {
+  padding: 28px;
+  border: 1px solid #e7edf4;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 4px 16px rgb(21 52 91 / 4%);
+}
+
+.session-start-card {
+  padding: 60px 28px;
+  text-align: center;
+}
+
+.session-start-card h2 {
+  margin: 0 0 10px;
+  color: #15345b;
+}
+
+.session-start-card p {
+  max-width: 420px;
+  margin: 0 auto 24px;
+  color: #8290a3;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.session-start-button {
+  padding: 13px 24px;
+  border: 0;
+  border-radius: 8px;
+  background: #2474d2;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.session-start-button:hover {
+  background: #195fae;
+}
+
+/* Layout tes dan numpad */
+.session-main-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  align-items: start;
+  gap: 20px;
+}
+
+.session-workspace {
+  min-width: 0;
+  margin-bottom: 0;
+}
+
+.workspace-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #edf1f6;
+}
+
+.workspace-heading h2 {
+  margin: 5px 0 0;
+  color: #15345b;
+  font-size: 20px;
+}
+
+.interval-counter {
+  padding: 10px 15px;
+  border-radius: 8px;
+  background: #edf5ff;
+  text-align: center;
+}
+
+.interval-counter strong {
+  color: #2474d2;
+  font-size: 19px;
+  font-variant-numeric: tabular-nums;
+}
+
+.column-instruction {
+  margin: 18px 0;
+  color: #8290a3;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Kolom angka dengan auto-scroll */
+.number-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  width: 100%;
+  max-width: 180px;
+  height: 420px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  margin: 0 auto;
+  padding: 12px;
+  border: 1px solid #e7edf4;
+  border-radius: 10px;
+  background: #fafcff;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #cbd7e5 transparent;
+}
+
+.number-row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  flex-shrink: 0;
+}
+
+.column-number {
+  color: #15345b;
+  font-size: 23px;
+  font-weight: 600;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.column-answer {
+  display: grid;
+  width: 38px;
+  height: 27px;
+  place-items: center;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  color: #2474d2;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.column-answer.answer-active {
+  border-color: #2474d2;
+  background: #edf5ff;
+  box-shadow: 0 0 0 2px rgb(36 116 210 / 10%);
+}
+
+.column-answer.answer-locked {
+  color: #2474d2;
+}
+
+.workspace-status {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+  color: #8290a3;
+  font-size: 12px;
+}
+
+.workspace-status strong {
+  color: #2474d2;
+}
+
+/* Numpad */
+.numpad-section {
+  position: sticky;
+  top: 24px;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.numpad-heading {
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.numpad-heading h2 {
+  margin: 0 0 5px;
+  color: #15345b;
+  font-size: 18px;
+}
+
+.numpad-heading span {
+  color: #8290a3;
+  font-size: 12px;
+}
+
+/* Tampilan angka yang dipilih */
+.numpad-display {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  padding: 12px 15px;
+  border: 1px solid #e7edf4;
+  border-radius: 8px;
+  background: #fafcff;
+}
+
+.numpad-display span {
+  color: #8290a3;
+  font-size: 12px;
+}
+
+.numpad-display strong {
+  color: #15345b;
+  font-size: 22px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Susunan tombol 789 / 456 / 123 / Hapus 0 Kirim */
+.virtual-numpad {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.numpad-key {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;
+  min-height: 65px;
+  padding: 8px;
+  border: 1px solid #e7edf4;
+  border-radius: 9px;
+  background: #f8fafd;
+  color: #15345b;
+  font-size: 22px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    border-color 0.15s,
+    transform 0.15s;
+}
+
+.numpad-key:hover:not(:disabled) {
+  border-color: #2474d2;
+  background: #edf5ff;
+}
+
+.numpad-key:active:not(:disabled) {
+  transform: scale(0.96);
+  background: #dcecff;
+}
+
+.numpad-key:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.numpad-key.numpad-delete,
+.numpad-key.numpad-submit {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.numpad-key.numpad-delete {
+  border-color: #f0dede;
+  background: #fff8f8;
+  color: #c14b4b;
+}
+
+.numpad-key.numpad-delete:hover:not(:disabled) {
+  border-color: #d96a6a;
+  background: #fff0f0;
+}
+
+.numpad-key.numpad-submit {
+  border-color: #2474d2;
+  background: #2474d2;
+  color: #ffffff;
+}
+
+.numpad-key.numpad-submit:hover:not(:disabled) {
+  border-color: #195fae;
+  background: #195fae;
+}
+
+/* Footer */
+.session-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+  color: #8290a3;
+  font-size: 12px;
+}
+
+.keyboard-instruction {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #edf1f6;
+}
+
+.keyboard-instruction span {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #8290a3;
+  font-size: 12px;
+}
+
+.keyboard-instruction kbd {
+  min-width: 76px;
+  padding: 5px 8px;
+  border: 1px solid #e1e8f0;
+  border-radius: 5px;
+  background: #f8fafd;
+  color: #15345b;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .session-main-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .numpad-section {
+    position: static;
+    max-width: 390px;
+    margin: 0 auto;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .test-session {
+    padding: 20px 14px;
+  }
+
+  .session-header {
+    align-items: flex-start;
+  }
+
+  .session-header h1 {
+    font-size: 21px;
+  }
+
+  .session-timer {
+    min-width: 100px;
+    padding: 10px;
+  }
+
+  .session-timer strong {
+    font-size: 21px;
+  }
+
+  .session-workspace,
+  .numpad-section {
+    padding: 18px;
+  }
+
+  .workspace-heading {
+    align-items: flex-start;
+  }
+
+  .number-column {
+    height: 360px;
+  }
+
+  .workspace-status,
+  .session-footer {
+    flex-direction: column;
+  }
+
+  .numpad-key {
+    min-height: 55px;
+  }
+}

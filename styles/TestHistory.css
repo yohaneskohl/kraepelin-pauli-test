@@ -1,0 +1,269 @@
+
+.history-page {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px;
+  color: #25364b;
+}
+
+.history-header {
+  margin-bottom: 28px;
+}
+
+.history-eyebrow {
+  color: #2474d2;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 1.2px;
+}
+
+.history-header h1 {
+  margin: 8px 0;
+  color: #15345b;
+  font-size: 27px;
+  font-weight: 750;
+  letter-spacing: -0.7px;
+}
+
+.history-header p {
+  margin: 0;
+  color: #8190a3;
+  font-size: 13px;
+}
+
+.history-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.history-summary-card {
+  display: flex;
+  min-height: 120px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 20px;
+  border: 1px solid #e7edf4;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.history-summary-card span {
+  color: #8190a3;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.history-summary-card strong {
+  margin: 7px 0 3px;
+  color: #15345b;
+  font-size: 27px;
+  font-weight: 750;
+}
+
+.history-summary-card small {
+  color: #9aa7b7;
+  font-size: 11px;
+}
+
+.history-list-section {
+  padding: 23px;
+  border: 1px solid #e7edf4;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.history-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.history-list-heading h2 {
+  margin: 0 0 5px;
+  color: #15345b;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.history-list-heading p {
+  margin: 0;
+  color: #8b99aa;
+  font-size: 12px;
+}
+
+.history-count {
+  padding: 7px 11px;
+  border-radius: 7px;
+  background: #edf5ff;
+  color: #2474d2;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.history-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.history-table th {
+  padding: 13px 14px;
+  border-bottom: 1px solid #e7edf4;
+  background: #f8fafc;
+  color: #8190a3;
+  font-size: 10px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.history-table th:first-child {
+  border-radius: 7px 0 0 7px;
+}
+
+.history-table th:last-child {
+  border-radius: 0 7px 7px 0;
+}
+
+.history-table td {
+  padding: 16px 14px;
+  border-bottom: 1px solid #f0f3f7;
+  color: #53647a;
+  font-size: 12px;
+}
+
+.history-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.history-date {
+  color: #53647a;
+}
+
+.history-test-type {
+  display: inline-block;
+  padding: 6px 9px;
+  border-radius: 6px;
+  background: #edf5ff;
+  color: #2474d2;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.history-accuracy {
+  color: #16845b;
+  font-weight: 700;
+}
+
+.history-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.history-view-button,
+.history-delete-button {
+  padding: 7px 10px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.history-view-button {
+  border-color: #dce9fa;
+  background: #edf5ff;
+  color: #2474d2;
+}
+
+.history-view-button:hover {
+  background: #dcecff;
+}
+
+.history-delete-button {
+  border-color: #f4dddd;
+  background: #fff5f5;
+  color: #d34b4b;
+}
+
+.history-delete-button:hover {
+  background: #ffe8e8;
+}
+
+.history-empty {
+  display: flex;
+  min-height: 260px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  text-align: center;
+}
+
+.history-empty-icon {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  margin-bottom: 15px;
+  place-items: center;
+  border-radius: 50%;
+  background: #edf5ff;
+  color: #2474d2;
+  font-size: 25px;
+}
+
+.history-empty h3 {
+  margin: 0 0 7px;
+  color: #15345b;
+  font-size: 15px;
+}
+
+.history-empty p {
+  max-width: 350px;
+  margin: 0;
+  color: #8b99aa;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .history-page {
+    padding: 25px 18px;
+  }
+
+  .history-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .history-list-section {
+    padding: 17px;
+  }
+
+  .history-list-heading {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .history-header h1 {
+    font-size: 23px;
+  }
+
+  .history-list-heading {
+    flex-direction: column;
+  }
+}

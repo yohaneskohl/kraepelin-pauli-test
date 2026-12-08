@@ -1,0 +1,49 @@
+
+.navbar {
+  height: 85px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar h3 {
+  font-size: 18px;
+  color: #1e293b;
+}
+
+.navbar > div:first-child p {
+  font-size: 12px;
+  color: #94a3b8;
+  margin-top: 5px;
+}
+
+.navbar-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.profile-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #dbeafe;
+  color: #2563eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.navbar-profile h4 {
+  font-size: 13px;
+}
+
+.navbar-profile p {
+  font-size: 11px;
+  color: #94a3b8;
+  margin-top: 4px;
+}
